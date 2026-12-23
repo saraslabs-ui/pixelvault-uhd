@@ -3,7 +3,7 @@ const wallpapers = [
  {id:2,title:'Into the Wild',category:'Nature',device:'Desktop',resolution:'4K · 3840×2160',image:'photo-1500530855697-b586d89ba3ee'},
  {id:3,title:'Midnight Earth',category:'AMOLED',device:'Mobile',resolution:'4K · 2160×3840',image:'photo-1519608487953-e999c86e7455'},
  {id:4,title:'Cosmic Dust',category:'Space',device:'Desktop',resolution:'4K · 3840×2160',image:'photo-1462331940025-496dfbfc7564'},
- {id:5,title:'Liquid Geometry',category:'Abstract',device:'Mobile',resolution:'4K · 2160×3840',image:'photo-1550858715-3d8c8a2b2c5a'},
+ {id:5,title:'Liquid Geometry',category:'Abstract',device:'Mobile',resolution:'4K · 2160×3840',image:'assets/liquid-geometry.svg'},
  {id:6,title:'Neon After Dark',category:'Technology',device:'Desktop',resolution:'4K · 3840×2160',image:'photo-1518770660439-4636190af475'},
  {id:7,title:'Ocean State',category:'Nature',device:'Mobile',resolution:'4K · 2160×3840',image:'photo-1518837695005-2083093ee35b'},
  {id:8,title:'Blue Horizon',category:'Abstract',device:'Desktop',resolution:'4K · 3840×2160',image:'photo-1534796636912-3b95b3ab5986'},
@@ -14,7 +14,7 @@ const wallpapers = [
 ];
 const grid=document.getElementById('wallpaperGrid'), search=document.getElementById('searchInput'), device=document.getElementById('deviceFilter'), empty=document.getElementById('emptyState');
 let activeCategory='All', visibleCount=9;
-const imageUrl=(id,w=900)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=85`;
+const imageUrl=(id,w=900)=>id.startsWith('assets/')?id:`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=85`;
 function filtered(){const q=search.value.trim().toLowerCase();return wallpapers.filter(w=>(activeCategory==='All'||w.category===activeCategory)&&(device.value==='All'||w.device===device.value)&&(!q||`${w.title} ${w.category} ${w.device}`.toLowerCase().includes(q)));}
 function render(){const items=filtered();grid.innerHTML=items.slice(0,visibleCount).map(w=>`<article class="wallpaper-card"><div class="wallpaper-image" data-id="${w.id}" tabindex="0" role="button" aria-label="Preview ${w.title}"><img src="${imageUrl(w.image,650)}" alt="${w.title} ${w.category.toLowerCase()} wallpaper" loading="lazy"><span class="resolution">${w.resolution.split(' · ')[0]}</span><button class="quick-view" data-id="${w.id}">View wallpaper ↗</button></div><div class="wallpaper-info"><div><b>${w.title}</b><small>${w.category} · ${w.resolution.split(' · ')[1]}</small></div><span class="device">${w.device}</span></div></article>`).join('');empty.hidden=items.length!==0;document.getElementById('loadMore').hidden=visibleCount>=items.length;}
 function openWallpaper(id){const w=wallpapers.find(x=>x.id===Number(id));if(!w)return;document.getElementById('dialogImage').src=imageUrl(w.image,1400);document.getElementById('dialogTitle').textContent=w.title;document.getElementById('dialogMeta').textContent=`${w.category} · ${w.device} · ${w.resolution}`;document.getElementById('downloadLink').href=imageUrl(w.image,2200);document.getElementById('downloadDialog').showModal();}

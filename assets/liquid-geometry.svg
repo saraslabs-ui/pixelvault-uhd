@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b20"/><stop offset=".52" stop-color="#17245b"/><stop offset="1" stop-color="#32104b"/></linearGradient>
+    <linearGradient id="liquidA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9fff2"/><stop offset=".28" stop-color="#4bd4ed"/><stop offset=".65" stop-color="#7665ef"/><stop offset="1" stop-color="#ed76c8"/></linearGradient>
+    <linearGradient id="liquidB" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#d5ff9a"/><stop offset=".45" stop-color="#54c9d7"/><stop offset="1" stop-color="#8e69ef"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#9a8aff" stop-opacity=".55"/><stop offset="1" stop-color="#9a8aff" stop-opacity="0"/></radialGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="32"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="22"/><feOffset dy="24"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="800" cy="500" r="560" fill="url(#glow)"/>
+  <g opacity=".22" filter="url(#blur)"><ellipse cx="420" cy="300" rx="330" ry="170" fill="#2fe3d1"/><ellipse cx="1190" cy="690" rx="360" ry="180" fill="#d14de8"/></g>
+  <g filter="url(#shadow)">
+    <path d="M250 520 C180 350 360 190 540 260 C670 310 650 430 790 410 C930 390 920 190 1100 210 C1280 230 1400 390 1320 550 C1260 670 1100 650 1010 760 C900 900 700 850 660 710 C620 570 330 700 250 520Z" fill="url(#liquidA)"/>
+    <path d="M390 520 C340 410 470 330 590 370 C700 410 700 540 820 530 C940 520 960 350 1080 360 C1190 370 1260 480 1200 580 C1150 670 1010 630 940 730 C860 840 700 790 700 670 C700 560 440 640 390 520Z" fill="url(#liquidB)" opacity=".72"/>
+    <path d="M520 480 C500 410 580 370 650 410 C720 450 700 530 780 560 C860 590 900 500 970 500 C1040 500 1080 560 1040 620 C990 690 900 650 850 710 C790 780 690 720 710 650 C730 580 550 570 520 480Z" fill="#101b4b" opacity=".68"/>
+  </g>
+  <g fill="none" stroke="#e4ffff" stroke-opacity=".5" stroke-width="3"><path d="M310 500 C360 320 520 270 640 340"/><path d="M930 260 C1090 180 1260 300 1280 430"/><path d="M760 760 C900 830 1040 760 1090 690"/></g>
+  <g fill="#eaffff" opacity=".75"><circle cx="330" cy="230" r="5"/><circle cx="1270" cy="220" r="4"/><circle cx="1370" cy="700" r="6"/><circle cx="230" cy="760" r="4"/></g>
+</svg>
