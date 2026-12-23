@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Discover beautiful UHD wallpapers for mobile, desktop and tablet. Explore nature, AMOLED, abstract, space and technology wallpapers. Find your next screen background at PixelVault UHD.">
+  <meta name="keywords" content="4K wallpapers, UHD wallpapers, desktop wallpapers, mobile wallpapers, AMOLED wallpapers, nature wallpapers">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PixelVault UHD — Wallpapers for Every Screen">
+  <meta property="og:description" content="Explore beautiful UHD wallpapers for mobile, desktop and tablet.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=85">
+  <title>PixelVault UHD — 4K Wallpapers for Mobile & Desktop</title>
+  <link rel="canonical" href="https://wallpapers.saraslabs.in/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"PixelVault UHD","url":"https://wallpapers.saraslabs.in/","description":"UHD wallpapers for mobile, desktop and tablet screens.","potentialAction":{"@type":"SearchAction","target":"https://wallpapers.saraslabs.in/?q={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="PixelVault UHD home"><span class="brand-mark">P</span><span>PixelVault <b>UHD</b></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#explore">Explore</a><a href="#categories">Categories</a><a href="#about">About</a></nav>
+    <a class="nav-cta" href="#explore">Explore wallpapers <span>↗</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR SCREEN. YOUR STYLE.</div>
+        <h1>Make every<br>pixel <span>personal.</span></h1>
+        <p>Discover wallpapers worth looking at. Curated UHD backgrounds for your phone, desktop and everything in between.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#explore">Explore collection <span>→</span></a><a class="text-btn" href="#categories">Browse categories</a></div>
+        <div class="hero-meta"><div><strong>4K+</strong><small>UHD-ready picks</small></div><i></i><div><strong>Every screen</strong><small>Mobile to desktop</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Featured mountain wallpaper">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1500&q=88" alt="Dramatic mountain peaks under a moody sky" fetchpriority="high">
+        <div class="art-shade"></div><div class="art-label"><span>EDITOR'S PICK</span><b>Above the ordinary.</b><small>Nature · Landscape</small></div><div class="art-index">01 / 04</div>
+      </div>
+    </section>
+    <section class="ad-slot" aria-label="Advertisement"><span>ADVERTISEMENT</span><div>Ad space reserved</div><small>Ads may appear here after AdSense approval.</small></section>
+    <section class="section" id="categories">
+      <div class="section-heading"><div><div class="eyebrow">FIND YOUR VIBE</div><h2>Explore by <span>category.</span></h2></div><p>A fresh look for every mood and device.</p></div>
+      <div class="category-grid">
+        <button class="category-card cat-nature" data-category="Nature"><span>01 / OUTDOORS</span><b>Nature</b><small>Mountains, forests & beyond ↗</small></button>
+        <button class="category-card cat-amoled" data-category="AMOLED"><span>02 / PURE BLACK</span><b>AMOLED</b><small>Deep blacks, bold details ↗</small></button>
+        <button class="category-card cat-space" data-category="Space"><span>03 / COSMIC</span><b>Space</b><small>Explore the unknown ↗</small></button>
+        <button class="category-card cat-abstract" data-category="Abstract"><span>04 / CREATIVE</span><b>Abstract</b><small>Shapes, colour & flow ↗</small></button>
+      </div>
+    </section>
+    <section class="section collection" id="explore">
+      <div class="section-heading collection-heading"><div><div class="eyebrow">THE WALLPAPER LIBRARY</div><h2>Find your <span>next view.</span></h2></div><div class="collection-tools"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search wallpapers..." aria-label="Search wallpapers"></label><select id="deviceFilter" aria-label="Filter by device"><option value="All">All screens</option><option value="Desktop">Desktop</option><option value="Mobile">Mobile</option></select></div></div>
+      <div class="filter-row" id="filterRow"><button class="filter active" data-filter="All">All wallpapers</button><button class="filter" data-filter="Nature">Nature</button><button class="filter" data-filter="AMOLED">AMOLED</button><button class="filter" data-filter="Space">Space</button><button class="filter" data-filter="Abstract">Abstract</button><button class="filter" data-filter="Technology">Technology</button></div>
+      <div class="wallpaper-grid" id="wallpaperGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No wallpapers match your search. Try another keyword.</p>
+      <div class="load-more-wrap"><button class="outline-btn" id="loadMore">Load more wallpapers <span>↓</span></button></div>
+    </section>
+    <section class="wide-banner" id="about"><div class="eyebrow">A BETTER BACKDROP STARTS HERE</div><h2>Your display deserves<br><span>a little more.</span></h2><p>PixelVault UHD is building a thoughtful collection of backgrounds for people who care about the details.</p><a href="#explore" class="primary-btn">Find your wallpaper →</a></section>
+    <section class="section info-section"><div><div class="eyebrow">MADE FOR YOUR DISPLAY</div><h2>Good wallpapers.<br><span>Great resolutions.</span></h2></div><div class="info-copy"><p>Choose backgrounds that complement your device. Our collection is organised to help you discover wallpapers by visual style and screen type.</p><p class="fine-print">Resolution and download availability are shown for each wallpaper. Always check the image licence before commercial reuse.</p></div></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">P</span><span>PixelVault <b>UHD</b></span></a><p>Give your screen a point of view.</p><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></div><small>© <span id="year"></span> PixelVault UHD. All rights reserved.</small></footer>
+  <dialog id="downloadDialog" class="download-dialog"><button class="dialog-close" id="closeDialog" aria-label="Close">×</button><img id="dialogImage" alt="Selected wallpaper preview"><div class="dialog-content"><div class="eyebrow">WALLPAPER DETAILS</div><h3 id="dialogTitle"></h3><p id="dialogMeta"></p><a id="downloadLink" class="primary-btn" href="#" target="_blank" rel="noopener">Open original image ↗</a><small>Use your browser's save option to download the image. Check the source licence before reuse.</small></div></dialog>
+  <script src="script.js" defer></script>
+</body>
+</html>
